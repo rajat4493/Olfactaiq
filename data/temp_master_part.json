@@ -1,0 +1,570 @@
+{
+  "profile": {
+    "skin_type": "oily",
+    "climate": "hot_humid",
+    "anosmias": [
+      "musk"
+    ],
+    "diet_flags": []
+  },
+  "biology_kb": {
+    "skin_types": {
+      "oily": {
+        "amplifies": [
+          "sweet",
+          "gourmand",
+          "white florals",
+          "woody",
+          "musky",
+          "oriental",
+          "heavy notes"
+        ],
+        "weakens": [
+          "citrus",
+          "green",
+          "aquatic",
+          "light fresh notes"
+        ],
+        "longevity": "extended",
+        "notes": "Oils trap scent molecules, enhancing intensity but may alter profile. Light notes balance natural amplification."
+      },
+      "dry": {
+        "amplifies": [
+          "woods",
+          "amber",
+          "resinous",
+          "vanilla",
+          "sandalwood",
+          "floral orientals"
+        ],
+        "weakens": [
+          "very light colognes",
+          "citrus",
+          "aquatic",
+          "green"
+        ],
+        "longevity": "reduced",
+        "notes": "Faster evaporation due to fewer binding oils. Oakmoss, animalic notes, patchouli, woods act as fixatives. Moisturize pulse points before application."
+      },
+      "acidic_ph": {
+        "amplifies": [
+          "florals",
+          "citrus",
+          "bright notes"
+        ],
+        "weakens": [
+          "woody notes",
+          "musks"
+        ],
+        "ph_range": "< 4.7",
+        "notes": "Lower pH breaks down molecules faster, creates sharper/more citrus-forward scents."
+      },
+      "alkaline_ph": {
+        "amplifies": [
+          "sweet notes",
+          "musks",
+          "gourmands"
+        ],
+        "weakens": [
+          "bright citrus",
+          "fresh notes"
+        ],
+        "ph_range": "> 5.5",
+        "notes": "Higher pH makes scents stronger but can mute brightness."
+      }
+    },
+    "climates": {
+      "hot_humid": {
+        "prefer": [
+          "citrus",
+          "green",
+          "tea",
+          "aromatic",
+          "light woods",
+          "aquatic",
+          "fresh florals"
+        ],
+        "avoid": [
+          "heavy gourmands",
+          "overly sweet ambers",
+          "oud",
+          "rose (heavy)",
+          "dense orientals"
+        ],
+        "projection": "stronger initially",
+        "longevity": "reduced",
+        "notes": "Heat accelerates evaporation. Humidity suspends molecules longer (boosting projection) but dilutes depth. Heavy notes become cloying."
+      },
+      "cold_dry": {
+        "prefer": [
+          "amber",
+          "resin",
+          "woods",
+          "spices",
+          "oud",
+          "dense orientals",
+          "vanilla",
+          "tonka"
+        ],
+        "avoid": [
+          "ultra-fresh body sprays",
+          "very light citrus colognes"
+        ],
+        "projection": "suppressed",
+        "longevity": "enhanced",
+        "notes": "Slow evaporation enhances longevity but reduces projection. Richer bases project better. Deeper base notes become more pronounced."
+      },
+      "dry_air": {
+        "effect": "rapid evaporation",
+        "longevity": "significantly reduced",
+        "notes": "Low humidity dries skin causing faster fade. Apply to moisturized skin."
+      },
+      "moderate": {
+        "prefer": [
+          "balanced compositions",
+          "chypres",
+          "foug\u00e8res",
+          "moderate florals"
+        ],
+        "notes": "Most versatile climate for fragrance performance."
+      }
+    },
+    "anosmias": {
+      "musk": {
+        "prevalence": "common",
+        "affected_compounds": [
+          "galaxolide",
+          "clean musks",
+          "polycyclic musks"
+        ],
+        "clues": [
+          "I cannot smell 'skin scents'",
+          "perfume disappears on me in 10 minutes",
+          "everyone else smells it but I don't",
+          "scent is too subtle/weak"
+        ],
+        "avoid": [
+          "clean musks",
+          "laundry-like scents",
+          "musk-dominant fragrances"
+        ],
+        "suggest": [
+          "amber",
+          "woods",
+          "vanilla",
+          "resins",
+          "citrus-dominant",
+          "spicy orientals"
+        ]
+      },
+      "iso_e_super": {
+        "prevalence": "~20% of population",
+        "affected_compounds": [
+          "ISO E Super",
+          "cedar synthetics"
+        ],
+        "clues": [
+          "perfume vanishes then reappears",
+          "I smell pickles at high concentration",
+          "very cedary or nothing",
+          "fragrance seems to pulse in and out"
+        ],
+        "avoid": [
+          "Molecule 01",
+          "Escentric 01",
+          "cedar-heavy fragrances",
+          "modern woody ambers with high ISO-E"
+        ],
+        "suggest": [
+          "natural cedar alternatives",
+          "sandalwood-based",
+          "amber without ISO-E",
+          "citrus-dominant"
+        ],
+        "notes": "Bonds slowly with receptors; large uniquely-shaped molecule. May seem invisible to wearer."
+      },
+      "ambroxan": {
+        "prevalence": "genetic variation",
+        "affected_compounds": [
+          "ambroxan",
+          "Ambrofix",
+          "cetalox"
+        ],
+        "clues": [
+          "scent disappears after 5 minutes",
+          "I smell nothing but others do",
+          "fragrance seems invisible",
+          "no projection to me"
+        ],
+        "avoid": [
+          "ambroxan-heavy fragrances",
+          "Molecule 02",
+          "modern aquatics with ambroxan",
+          "Sauvage-style compositions"
+        ],
+        "suggest": [
+          "natural ambergris alternatives",
+          "labdanum-based",
+          "vanilla",
+          "tonka",
+          "non-ambroxan woods"
+        ],
+        "notes": "Genetic receptor differences cause anosmia or rapid fatigue. Large persistent molecules temporarily desensitize receptors."
+      },
+      "synthetic_ambers": {
+        "prevalence": "common",
+        "affected_compounds": [
+          "synthetic ambers",
+          "salicylates",
+          "Cetalox"
+        ],
+        "clues": [
+          "amber fragrances smell flat",
+          "no warmth from amber notes",
+          "sweet but no depth"
+        ],
+        "avoid": [
+          "synthetic amber-dominant fragrances"
+        ],
+        "suggest": [
+          "natural amber (labdanum)",
+          "benzoin",
+          "vanilla",
+          "tonka",
+          "natural resin blends"
+        ],
+        "notes": "High molecular weight prevents fitting olfactory receptors."
+      },
+      "aldehydes": {
+        "prevalence": "moderate",
+        "affected_compounds": [
+          "aldehydes C10-C12"
+        ],
+        "clues": [
+          "classic Chanel No. 5 smells soapy/flat",
+          "no sparkle from aldehydic florals",
+          "perfume smells dull"
+        ],
+        "avoid": [
+          "aldehydic florals",
+          "classic French perfumes",
+          "soapy clean scents"
+        ],
+        "suggest": [
+          "non-aldehydic florals",
+          "gourmands",
+          "orientals",
+          "fresh citrus"
+        ]
+      },
+      "indoles": {
+        "prevalence": "uncommon but significant",
+        "affected_compounds": [
+          "indole",
+          "skatole"
+        ],
+        "clues": [
+          "white florals smell like decay/fecal",
+          "jasmine is unbearable",
+          "orange blossom is repulsive"
+        ],
+        "avoid": [
+          "heavy white florals",
+          "jasmine-dominant",
+          "tuberose",
+          "gardenia"
+        ],
+        "suggest": [
+          "citrus florals",
+          "rose",
+          "violet",
+          "light aquatics",
+          "woods"
+        ]
+      }
+    },
+    "dietary_effects": {
+      "sulfur_rich_foods": {
+        "foods": [
+          "garlic",
+          "onions",
+          "cruciferous vegetables",
+          "eggs"
+        ],
+        "effect": "alters_skin_chemistry",
+        "impact": [
+          "aromas seep through pores",
+          "mixes with perfume",
+          "may make fragrances sharper or more intense",
+          "temporarily changes skin type"
+        ],
+        "duration": "until fully digested",
+        "notes": "Strong aromas emerge through skin, mixing with applied fragrance."
+      },
+      "spicy_foods": {
+        "foods": [
+          "hot peppers",
+          "curry",
+          "cumin",
+          "fenugreek"
+        ],
+        "effect": "increases_sweating",
+        "impact": [
+          "magnifies body odor",
+          "accelerates fragrance evaporation",
+          "may intensify warm/spicy notes in perfume"
+        ],
+        "notes": "Increases perspiration which affects fragrance projection."
+      },
+      "red_meat": {
+        "effect": "warmer_base_note",
+        "impact": [
+          "creates warmer undertone in natural scent",
+          "may enhance animalic notes in fragrance"
+        ],
+        "contrast": "vegetarian diet perceived as more pleasant body odor",
+        "notes": "Affects natural body chemistry, creating warmer base."
+      },
+      "alcohol_consumption": {
+        "effect": "metabolites_through_skin",
+        "impact": [
+          "can create sour undertone",
+          "may clash with sweet notes",
+          "increases sweating"
+        ],
+        "notes": "Ethanol metabolites emerge through pores."
+      },
+      "high_sugar_diet": {
+        "effect": "sweeter_body_chemistry",
+        "impact": [
+          "may enhance gourmand notes",
+          "can make sweet perfumes cloying"
+        ],
+        "notes": "Affects blood sugar and natural scent profile."
+      }
+    },
+    "note_families_by_condition": {
+      "heat_resistant": {
+        "notes": [
+          "citrus",
+          "green",
+          "aromatic",
+          "tea",
+          "light florals",
+          "aquatic"
+        ],
+        "reason": "Quick evaporation prevents becoming heavy/cloying in heat."
+      },
+      "cold_enhancing": {
+        "notes": [
+          "amber",
+          "resin",
+          "woods",
+          "oud",
+          "spices",
+          "vanilla",
+          "tonka",
+          "labdanum"
+        ],
+        "reason": "Slow evaporation allows complex base notes to develop fully."
+      },
+      "oily_skin_balance": {
+        "notes": [
+          "citrus",
+          "green",
+          "aquatic",
+          "light woods",
+          "tea"
+        ],
+        "reason": "Counterbalances natural amplification from skin oils."
+      },
+      "dry_skin_fixatives": {
+        "notes": [
+          "oakmoss",
+          "patchouli",
+          "woods",
+          "amber",
+          "animalics",
+          "vanilla",
+          "sandalwood"
+        ],
+        "reason": "Heavy molecules cling longer to dry skin surface."
+      },
+      "high_projection": {
+        "notes": [
+          "aldehydes",
+          "citrus",
+          "aromatic",
+          "white florals",
+          "certain synthetics"
+        ],
+        "factors": [
+          "low molecular weight",
+          "high volatility",
+          "temperature sensitivity"
+        ]
+      },
+      "high_longevity": {
+        "notes": [
+          "musks",
+          "woods",
+          "resins",
+          "amber",
+          "patchouli",
+          "vetiver",
+          "oud"
+        ],
+        "factors": [
+          "high molecular weight",
+          "low volatility",
+          "skin binding"
+        ]
+      }
+    },
+    "application_tips": {
+      "dry_skin": {
+        "pre_application": "moisturize pulse points with unscented lotion",
+        "application_points": [
+          "moisturized areas",
+          "hair (if not oily)",
+          "clothing (test first)"
+        ],
+        "avoid": "rubbing wrists together (breaks molecules)"
+      },
+      "oily_skin": {
+        "application_strategy": "use lighter hand",
+        "application_points": [
+          "pulse points sparingly",
+          "clothing for less intensity"
+        ],
+        "note_selection": "prefer fresh/light notes that won't be over-amplified"
+      },
+      "hot_climate": {
+        "application_strategy": "apply to clothing or hair instead of skin",
+        "timing": "apply lighter amount, reapply as needed",
+        "storage": "keep fragrances in cool, dark place to prevent degradation"
+      },
+      "cold_climate": {
+        "application_strategy": "apply generously to skin",
+        "application_points": [
+          "under clothing layers for warmth activation",
+          "pulse points"
+        ],
+        "note_selection": "richer concentrations (EDP, parfum) over EDT/EDC"
+      }
+    },
+    "concentration_performance": {
+      "parfum": {
+        "concentration": "20-30%",
+        "longevity": "8-12+ hours",
+        "projection": "moderate to low (intimate)",
+        "best_for": [
+          "dry skin",
+          "cold weather",
+          "long-lasting needs"
+        ]
+      },
+      "eau_de_parfum": {
+        "concentration": "15-20%",
+        "longevity": "6-8 hours",
+        "projection": "moderate to strong",
+        "best_for": [
+          "most versatile",
+          "everyday wear",
+          "balanced performance"
+        ]
+      },
+      "eau_de_toilette": {
+        "concentration": "5-15%",
+        "longevity": "3-5 hours",
+        "projection": "moderate",
+        "best_for": [
+          "hot weather",
+          "office environments",
+          "oily skin"
+        ]
+      },
+      "eau_de_cologne": {
+        "concentration": "2-5%",
+        "longevity": "2-3 hours",
+        "projection": "light",
+        "best_for": [
+          "very hot weather",
+          "gym/sports",
+          "refreshing boost"
+        ]
+      }
+    },
+    "troubleshooting": {
+      "no_longevity": {
+        "possible_causes": [
+          "dry skin",
+          "specific anosmia",
+          "low concentration",
+          "hot weather",
+          "acidic skin pH"
+        ],
+        "solutions": [
+          "moisturize before applying",
+          "try different note families",
+          "use higher concentration",
+          "apply to clothing",
+          "test skin pH"
+        ]
+      },
+      "no_projection": {
+        "possible_causes": [
+          "cold weather",
+          "specific anosmia",
+          "nose blindness",
+          "underapplication"
+        ],
+        "solutions": [
+          "use richer bases",
+          "verify with others",
+          "take breaks from scent",
+          "apply more generously"
+        ]
+      },
+      "scent_morphs_badly": {
+        "possible_causes": [
+          "skin chemistry mismatch",
+          "dietary factors",
+          "medication interaction",
+          "pH incompatibility"
+        ],
+        "solutions": [
+          "try on clothing",
+          "adjust diet temporarily",
+          "consult doctor about medications",
+          "test different note families"
+        ]
+      },
+      "too_strong": {
+        "possible_causes": [
+          "oily skin",
+          "hot weather",
+          "overapplication",
+          "enclosed space"
+        ],
+        "solutions": [
+          "use lighter notes",
+          "apply less",
+          "spray from distance",
+          "apply to clothing instead"
+        ]
+      },
+      "disappears_then_reappears": {
+        "possible_causes": [
+          "ISO-E Super anosmia",
+          "olfactory fatigue",
+          "temperature fluctuation"
+        ],
+        "solutions": [
+          "avoid ISO-E heavy fragrances",
+          "take scent breaks",
+          "verify projection with others"
+        ]
+      }
+    }
+  },
