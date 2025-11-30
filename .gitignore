@@ -61,5 +61,5 @@ build/
 dist/
 *.egg-info
 
-
+data/
 mlx-examples/
